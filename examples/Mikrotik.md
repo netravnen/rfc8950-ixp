@@ -2,13 +2,14 @@
 Credit to Amin Younessi for the configuration.
 
 ## Known Issues
-When running `/routing/bgp/instance/print`, the extended next-hop encoding capability ("`enhe`") seems to not be shown for the `local.capabilities` attribute, even though it is advertised to peers (can be checked on the receiving end). The `remote.capabilities` attribute is displayed correctly, though.
+On versions prior to 7.21, when running `/routing/bgp/instance/print`, the extended next-hop encoding capability ("`enhe`") is not shown for the `local.capabilities` attribute, even though it is advertised to peers (can be checked on the receiving end). The `remote.capabilities` attribute is displayed correctly. This display issue was addressed in RouterOS 7.21, which changed behaviour to always advertise the extended next-hop capability for all supported address families.
 
 ## Minimum Software Version
 ### Supported since
 [7.20beta5](https://mikrotik.com/download/changelogs#c-testing-v7_20beta5)
+(available in the stable channel since [7.20](https://forum.mikrotik.com/t/v7-20-stable-is-released/265196))
 ### Tested with
-7.20beta5
+7.20beta5, 7.21 (stable / long-term), 7.22 (stable)
 
 ## Configuration
 ### Setup
